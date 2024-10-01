@@ -28,7 +28,7 @@ Create Systemd service
 
 Manta setup (used for storing images)
 
-* https://elipse-uq.atlassian.net/wiki/spaces/T/pages/1469808691 
+* https://github.com/UQ-eLIPSE/think-chat-learn/wiki/Manta-Setup
 
 * Copy Manta private key to /var/www/tcl_id.rsa on server
 
