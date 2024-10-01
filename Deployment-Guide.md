@@ -58,7 +58,7 @@ Pre-requisites (deployment server/zone)
 
 * Docker is installed
 
-* `server.env` and `common.env` are correctly configured (https://elipse-uq.atlassian.net/wiki/spaces/T/pages/1467416653 )
+* `server.env` and `common.env` are correctly configured and can be found in `/science/stor/TCL/envs`. Make sure the URL is set correctly.
 
 Steps
 
