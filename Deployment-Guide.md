@@ -1,4 +1,4 @@
-Steps to set up zone
+### Steps to set up zone:
 
 Create zone
 
