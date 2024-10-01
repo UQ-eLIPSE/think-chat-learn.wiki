@@ -1,3 +1,5 @@
+Create Manta user, role and policy along with the associated key.
+
 ```
 vim tcl-user.json
 {"login":"tcl","email":"science-tcl@uq.edu.au","firstName":"tcl","lastName":"science", "password": "test1345"}
